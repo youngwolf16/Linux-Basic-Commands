@@ -1,0 +1,91 @@
+# ================================
+# 🐧 Linux Command Notes – Quick Reference Guide
+# ================================
+
+# --------------------------------
+# 📁 Directory Management
+# --------------------------------
+
+# --------------------------------
+# 👤 Author : S Sanjay Kumar
+# --------------------------------
+
+
+# List contents of current directory
+ls
+
+# Create a new directory
+mkdir folder-name          # Example: mkdir projects
+
+# Create multiple directories at once
+mkdir folder1 folder2      # Example: mkdir images videos docs
+
+# Create numbered directories with same prefix
+mkdir folder{1..3}         # Creates folder1, folder2, folder3
+
+# Remove an empty directory
+rmdir folder-name          # Example: rmdir old_folder
+
+
+# --------------------------------
+# 📂 Navigating Directories
+# --------------------------------
+
+# Change to a specific directory
+cd folder-name             # Example: cd documents
+
+# Go up one level to parent directory
+cd ..
+
+# Go to previous directory
+cd -
+
+# Go to home directory
+cd
+
+# Absolute path (starts from root '/')
+cd /home/Sanjay/projects  # Example of absolute path
+
+# Relative path (based on current location)
+cd ../images               # Example of relative path
+
+
+# --------------------------------
+# 🧹 Terminal Management
+# --------------------------------
+
+# Clear the terminal screen
+clear                      # Shortcut: Ctrl + L
+
+# Show current working directory (absolute path)
+pwd                        # Example output: /home/Sanjay/projects
+
+
+# --------------------------------
+# 📚 Help & Documentation
+# --------------------------------
+
+# View manual page for a command
+man command                # Example: man ls
+                           # Press 'q' to exit manual view
+
+
+# --------------------------------
+# 📄 File Management
+# --------------------------------
+
+# Create an empty file or update its timestamp
+touch file-name            # Example: touch notes.txt
+
+# Remove a file
+rm file-name               # Example: rm old_notes.txt
+
+# Remove a file with confirmation prompt
+rm -i file-name            # Example: rm -i important.txt
+
+# Remove a folder and all its contents recursively
+rm -r folder-name          # Example: rm -r temp_folder
+
+# ================================
+# End of Notes
+# ================================
