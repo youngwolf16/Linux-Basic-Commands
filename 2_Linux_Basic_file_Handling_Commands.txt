@@ -1,0 +1,76 @@
+# ===============================
+# 📂 Linux File Handling Commands
+# ===============================
+
+# -------------------------------
+# 📝 Editing Files with vi Editor
+# -------------------------------
+
+# --------------------------------
+# 👤 Author : S Sanjay Kumar
+# --------------------------------
+
+
+vi filename           # Open or create a file (e.g., vi notes.txt)
+
+# --- vi Modes ---
+# esc   : Escape mode (default for commands)
+# i     : Insert mode (for typing)
+# v     : Visual mode (for selecting text)
+
+# --- Commands in Escape Mode ---
+gg                    # Go to the first line
+ngg                   # Go to line number 'n' (e.g., 20gg)
+Shift + G             # Go to the last line
+yy                    # Copy current line
+nyy                   # Copy 'n' lines (e.g., 3yy)
+p                     # Paste below current line
+P                     # Paste above current line
+np                    # Paste 'n' times (e.g., 2p)
+dd                    # Delete current line
+ndd                   # Delete 'n' lines (e.g., 5dd)
+u                     # Undo last change
+Ctrl + r              # Redo undone change
+
+# --- Closing the File ---
+:wq                   # Save and quit
+:q                    # Quit without saving (if no changes)
+:q!                   # Force quit without saving
+Shift + ZZ            # Save and quit (shortcut)
+
+# --------------------------------------
+# 📖 Displaying File Content in Terminal
+# --------------------------------------
+
+cat filename          # Display file content
+tac filename          # Display file content in reverse order
+head -n filename      # Show first 'n' lines (e.g., head -5 notes.txt)
+tail -n filename      # Show last 'n' lines (e.g., tail -10 notes.txt)
+
+# -------------------------------
+# 📋 Copying Files and Directories
+# -------------------------------
+
+cp file1 file2        # Copy file1 to file2
+cp -r dir1 dir2       # Recursively copy directory dir1 to dir2
+
+# -----------------------------
+# 🚚 Moving and Renaming Files
+# -----------------------------
+
+mv file1 file2        # Move or rename file1 to file2
+
+# -------------------------------
+# 🗣️ Echo Text and Print Variables
+# -------------------------------
+
+echo "Hello World"    # Print text to terminal
+echo $name            # Print value of variable 'name'
+
+# -------------------------------
+# 📤 Redirecting Terminal Output
+# -------------------------------
+
+ls > output.txt       # Save output of 'ls' to output.txt
+ls -l                 # List files with detailed info
+lse 2> error.txt      # Redirect error output to error.txt (note: 'lse' is a typo)
