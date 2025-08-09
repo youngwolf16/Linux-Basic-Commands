@@ -1,0 +1,114 @@
+# ============================================
+# 🧵 Linux Advanced File & Shell Commands Notes
+# ============================================
+
+# -------------------------------
+# 🔗 Piping
+# -------------------------------
+
+# Piping sends the output of one command as input to the next.
+cmd1 | cmd2 | cmd3      # Output of cmd1 → input of cmd2 → output of cmd2 → input of cmd3
+
+# Example:
+ls | wc                 # Counts lines, words, and characters in the output of 'ls'
+ps aux | grep firefox   # Filters running processes to show only those related to 'firefox'
+
+# -------------------------------
+# 📝 Word Count
+# -------------------------------
+
+wc filename.txt         # Prints number of lines, words, and characters in the file
+
+# Example:
+wc notes.txt            # Output: 10 50 300 → 10 lines, 50 words, 300 characters
+
+wc                     # Without a file, lets you type input manually
+# Type your text, then press Ctrl + D to end input and get the count
+
+# Example:
+Hello world!
+This is a test.
+# (Press Ctrl + D)
+# Output: 2 6 30 → 2 lines, 6 words, 30 characters
+
+# -------------------------------
+# 📄 File Types & Permissions (ls -l)
+# -------------------------------
+
+ls -l                   # Lists files with detailed info including type and permissions
+
+# First character indicates file type:
+# - : Regular file
+# d : Directory
+# p : Pipe file
+# s : Socket file
+# c : Character device
+# b : Block device
+# l : Link file
+
+# Example:
+-rw-r--r-- 1 user group 1234 Aug 9  notes.txt   # Regular file
+drwxr-xr-x 2 user group 4096 Aug 9  documents   # Directory
+
+# Next 9 characters show permissions:
+# Format: (user)(group)(others)
+# Each section has read (r=4), write (w=2), execute (x=1)
+
+# Example:
+-rwxr-xr-- → user: rwx (7), group: r-x (5), others: r-- (4)
+
+# -------------------------------
+# 🔐 Changing Permissions (chmod)
+# -------------------------------
+
+chmod 644 filename      # Sets permissions: user rw (6), group r (4), others r (4)
+
+# Example:
+chmod 755 script.sh     # user: rwx (7), group: rx (5), others: rx (5)
+
+# Add execute permission to group
+chmod g+x filename      # Adds execute (x) to group
+
+# Remove execute permission from group
+chmod g-x filename      # Removes execute (x) from group
+
+# -------------------------------
+# 📊 File Info (stat)
+# -------------------------------
+
+stat filename           # Displays detailed file info (size, access time, inode, etc.)
+
+# Example:
+stat notes.txt
+# Output includes:
+# Size: 1234
+# Access: 2025-08-09 19:00
+# Modify: 2025-08-09 18:45
+# Change: 2025-08-09 18:46
+# Inode: 123456
+
+# -------------------------------
+# 🧩 Aliases
+# -------------------------------
+
+alias l='ls -l'         # Creates shortcut 'l' for 'ls -l'
+
+# Example:
+alias gs='git status'   # Typing 'gs' will run 'git status'
+
+# To make aliases permanent, add them to ~/.bashrc or ~/.zshrc
+
+# -------------------------------
+# 🌐 Environment Variables
+# -------------------------------
+
+printenv                # Displays environment variables
+env                     # Also displays environment variables
+
+# Example:
+printenv USER           # Shows current username
+printenv PATH           # Shows system path for executables
+
+# Set a temporary variable:
+export name="Tharani"
+echo $name              # Output: Tharani
