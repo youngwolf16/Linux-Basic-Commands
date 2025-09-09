@@ -73,4 +73,4 @@ echo $name            # Print value of variable 'name'
 
 ls > output.txt       # Save output of 'ls' to output.txt
 ls -l                 # List files with detailed info
-lse 2> error.txt      # Redirect error output to error.txt (note: 'lse' is a typo)
+ls 2> error.txt      # Redirect error output to error.txt 
